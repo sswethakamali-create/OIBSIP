@@ -81,3 +81,17 @@ WebDev-L1-TemperatureConverter/
 ## Developed By
 
 **Swethakamali S**
+
+## Screenshots
+
+### Screenshot 1
+![Tempora Screenshot 1](screenshots/image.png)
+
+### Screenshot 2
+![Tempora Screenshot 2](screenshots/image-1.png)
+
+### Screenshot 3
+![Tempora Screenshot 3](screenshots/image-2.png)
+
+### Screenshot 4
+![Tempora Screenshot 4](screenshots/image-3.png)
